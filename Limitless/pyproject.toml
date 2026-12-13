@@ -8,12 +8,12 @@ The increased points going into skills also applies to Class Mods.
 """
 
 [project.urls]
-Homepage = "https://github.com/Blmodded114/Bl2-SDK-Mods"
-Repository = "https://github.com/Blmodded114/Bl2-SDK-Mods.git"
-"Bug Tracker" = "https://github.com/Blmodded114/Bl2-SDK-Mods/issues"
+Homepage = "https://github.com/Blmodded114/Willow2-SDK-Mods"
+Repository = "https://github.com/Blmodded114/Willow2-SDK-Mods.git"
+"Bug Tracker" = "https://github.com/Blmodded114/Willow2-SDK-Mods/issues"
 
 [tool.sdkmod]
 name = "Limitless"
-supported_games = ["BL2","TPS","AoDK"]
-download = "https://github.com/Blmodded114/Bl2-SDK-Mods/raw/refs/heads/main/Limitless/Limitless.sdkmod"
+supported_games = ["BL2", "TPS", "AoDK"]
+download = "https://github.com/Blmodded114/Willow2-SDK-Mods/raw/refs/heads/main/Limitless/Limitless.sdkmod"
 license = { name = "MIT", url = "https://choosealicense.com/licenses/mit/" }
